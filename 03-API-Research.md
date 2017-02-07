@@ -1,0 +1,1 @@
+Documentation of the interaction with an API will be presented in this section.
