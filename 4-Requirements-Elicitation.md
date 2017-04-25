@@ -1,1 +1,1 @@
-Functional Requirements for TweetSea Application:
+Requirements Elicitation for TweetSea Application:
