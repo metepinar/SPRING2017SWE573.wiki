@@ -1,0 +1,1 @@
+Functional Requirements for TweetSea Application:
