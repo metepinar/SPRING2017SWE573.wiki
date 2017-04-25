@@ -1,1 +1,0 @@
-Requirements Analysis for TweetSea application:
